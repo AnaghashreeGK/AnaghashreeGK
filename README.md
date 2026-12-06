@@ -47,7 +47,7 @@ An intent-native clinical and insurance web operating layer (not a chatbot overl
 ### ⚡ 2. Distributed Memory Grid for Real-Time LLM Inference *(Zaalima Development Internship)*
 A Python-driven distributed memory grid architecture designed to optimize memory pooling and low-latency state sharing across real-time Large Language Model (LLM) inference workloads.
 - **Focus Areas:** Python, Distributed Systems, Memory Grid Architecture, Real-Time LLM Inference
-- 🔗 [View Code on GitHub](https://github.com/AnaghashreeGK/YOUR_REPO_NAME)
+- 🔗 [View Code on GitHub](https://github.com/AnaghashreeGK/distributed-llm-inference-grid)
 
 ---
 
